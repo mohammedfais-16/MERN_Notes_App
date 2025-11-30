@@ -1,0 +1,15 @@
+---
+- name: Deploy MERN Notes Application
+  hosts: kubernetes
+  become: yes
+  vars:
+    docker_version: "24.0"
+    kubectl_version: "1.28.0"
+    app_namespace: "mern-notes-app"
+  
+  roles:
+    - common
+    - docker
+    - kubernetes
+    - application
+

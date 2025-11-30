@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: mern-notes-app
+  labels:
+    name: mern-notes-app
+    environment: production
+

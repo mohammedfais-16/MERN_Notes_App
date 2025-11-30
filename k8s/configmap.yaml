@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mern-notes-config
+  namespace: mern-notes-app
+data:
+  MONGO_INITDB_DATABASE: "notesapp"
+  NODE_ENV: "production"
+  PORT: "3000"
+  VITE_API_URL: "http://backend-service:3000"
+
